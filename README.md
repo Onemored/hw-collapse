@@ -1,6 +1,6 @@
 # Collapse widget
 
-[![Build status](https://ci.appveyor.com/api/projects/status/github/onemored/hw-collapse?branch=main&svg=true)](https://ci.appveyor.com/project/onemored/hw-collapse)
+[![Build Status](https://github.com/onemored/hw-collapse/actions/workflows/deploy.yml/badge.svg)](https://github.com/onemored/hw-collapse/actions)
 
 ## Demo
 
