@@ -1,6 +1,6 @@
 # Collapse widget
 
-[![Build Status](https://github.com/onemored/hw-collapse/actions/workflows/deploy.yml/badge.svg)](https://github.com/onemored/hw-collapse/actions)
+[![Build Status](https://github.com/onemored/hw-collapse/actions/workflows/pages.yml/badge.svg)](https://github.com/onemored/hw-collapse/actions)
 
 ## Demo
 
