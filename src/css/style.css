@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.page {
+  padding: 40px 16px;
+}
+
+.collapse-widget {
+  max-width: 620px;
+}
+
+.collapse-toggle {
+  display: inline-block;
+  padding: 10px 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  background-color: #0d6efd;
+  border: 1px solid #0d6efd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.collapse-toggle:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.collapse {
+  overflow: hidden;
+  height: 0;
+  transition: height 300ms ease;
+}
+
+.collapse__content {
+  margin-top: 16px;
+  padding: 16px;
+  line-height: 1.5;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+}
