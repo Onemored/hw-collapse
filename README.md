@@ -33,6 +33,9 @@ npm run build
 ```text
 .
 ├── .gitignore
+├── .github
+|   └── workflows
+|       └── pages.yml
 ├── README.md
 ├── appveyor.yml
 ├── package.json
